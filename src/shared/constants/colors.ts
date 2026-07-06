@@ -1,0 +1,32 @@
+export const COLORS = {
+  primary: "#13172c",
+  secondary: "#f7072c",
+  background: "#f5f5f5",
+  white: "#ffffff",
+  textPrimary: "#222222",
+  textSecondary: "#666666",
+  border: "#cccccc",
+  error: "#ec0b35",
+  divider: "#f0f0f0",
+} as const;
+
+export const POKEMON_TYPE_COLORS: Record<string, string> = {
+  fire: '#f08030',
+  water: '#6890f0',
+  grass: '#78c850',
+  electric: '#f8d030',
+  normal: '#a8a878',
+  poison: '#a040a0',
+  bug: '#a8b820',
+  flying: '#a890f0',
+  ground: '#e0c068',
+  rock: '#b8a038',
+  psychic: '#f85888',
+  ice: '#98d8d8',
+  ghost: '#705898',
+  fighting: '#c03028',
+  dragon: '#7038f8',
+  dark: '#705848',
+  steel: '#b8b8d0',
+  fairy: '#ee99ac',
+};
